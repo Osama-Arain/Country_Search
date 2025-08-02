@@ -1,12 +1,67 @@
-# React + Vite
+# 🌍 Country Info Finder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **React + Vite** app that allows users to search any country and view detailed information like:
 
-Currently, two official plugins are available:
+- 🏳️ Flag  
+- 🏛️ Capital  
+- 🌐 Region  
+- 👥 Population  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 **Live Demo**: [https://country-search-pi-two.vercel.app/](https://country-search-pi-two.vercel.app/)  
+📦 **GitHub Repo**: [https://github.com/Osama-Arain/Country_Search/](https://github.com/Osama-Arain/Country_Search/)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- 🔍 Real-time search using the REST Countries API  
+- ⚛️ React functional component with hooks  
+- 🔁 API call using Axios  
+- 📱 Fully responsive and modern UI  
+- 🎨 Smooth animations and fade-in effects  
+
+---
+
+## 🛠️ Tech Stack
+
+- React  
+- Vite  
+- JavaScript (ES6+)  
+- Axios  
+- REST Countries API  
+- CSS3
+
+---
+
+## 🚀 Getting Started
+
+To run this project locally:
+
+```bash
+# Clone the repository
+git clone https://github.com/Osama-Arain/Country_Search.git
+
+# Navigate to the project folder
+cd Country_Search
+
+# Install dependencies
+npm install
+
+# Run the development server
+npm run dev
+
+
+🌐 API Reference
+This project uses:
+🔗 https://restcountries.com/v3.1/name/{country}
+
+🙌 Acknowledgements
+REST Countries API
+
+React
+
+Vite
+
+📬 Feedback
+If you like this project or have ideas to improve it, feel free to ⭐ the repo or open an issue!
+  
